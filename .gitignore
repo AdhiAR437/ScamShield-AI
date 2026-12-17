@@ -247,3 +247,7 @@ secrets.json
 # Local model cache
 .cache/
 models/
+
+# Local datasets
+data/*.csv
+data/*.jsonl

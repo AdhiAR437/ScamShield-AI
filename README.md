@@ -25,11 +25,26 @@ Traditional spam detection systems often rely on binary classification and keywo
 - Hugging Face
 - Kaggle
 
-## Dataset
+## Dataset Engineering
 
-- Training dataset: 1,000 requested synthetic examples
-- Evaluation dataset: 150 requested independent synthetic examples
-- Languages: English, Hindi, Hinglish and Kannada-English
+The initial synthetic dataset contained 1,000 training examples and 150 evaluation examples. Structural validation identified JSON formatting issues, inconsistent classifications and significant class imbalance.
+
+To address these issues, a reproducible data preparation pipeline was developed to clean, standardise, deduplicate and rebalance the training data.
+
+### Final Dataset
+
+- Training examples: 1,200
+- Independent evaluation examples: 90
+- High-risk training examples: 600
+- Medium-risk training examples: 240
+- Low-risk training examples: 360
+- Structural validation pass rate: 100%
+- Identical normalised train/test prompts: 0
+- Adaption dataset quality score: 9/10
+
+The dataset includes synthetic and template-generated examples. Structural validation does not guarantee semantic correctness or real-world generalisation.
+
+The evaluation dataset is excluded from model training.
 
 ## Evaluation Metrics
 
