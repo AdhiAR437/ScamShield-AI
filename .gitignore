@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AI / ML model weights
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Training artifacts
+checkpoints/
+wandb/
+runs/
+outputs/
+
+# Credentials
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+secrets.json
+
+# Local model cache
+.cache/
+models/
