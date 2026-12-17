@@ -269,3 +269,7 @@ hf_token.txt
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Downloaded training and model archives
+*.tgz
+*.tar.gz

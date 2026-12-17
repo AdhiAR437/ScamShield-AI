@@ -96,19 +96,19 @@ Independent evaluation was conducted on 90 held-out synthetic examples using Kag
 - 75% comparative win rate in AutoScientist's separate built-in evaluation.
 - Medium-risk F1 improved from 0% to 84.21%.
 
-### Model Performance Comparison
+## Model Performance Comparison
 
 ![Model Comparison](results/charts/model_comparison.png)
 
-### Training Results
+## Training Results
 
-![AutoScientist Win Rate](results/charts/win_rate.png)
+![AutoScientist Win Rate](results/charts/win-rates.png)
 
-![Training Loss](results/charts/training_loss.png)
+![Training Loss](results/charts/train-eval-loss.png)
 
-![Learning Rate](results/charts/learning_rate.png)
+![Learning Rate](results/charts/train-eval-learning-rate.png)
 
-![Gradient Norm](results/charts/gradient_norm.png)
+![Gradient Norm](results/charts/train-eval-gradient-norm.png)
 
 ## Example Response
 
