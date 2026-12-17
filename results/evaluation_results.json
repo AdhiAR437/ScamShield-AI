@@ -1,0 +1,84 @@
+{
+  "base": {
+    "examples": 90,
+    "risk_accuracy": 0.7333333333333333,
+    "scam_category_accuracy": 0.5777777777777777,
+    "high_risk_precision": 0.78125,
+    "high_risk_recall": 1.0,
+    "risk_macro_f1": 0.5886939571150097,
+    "low_risk_false_positive_rate": 0.0,
+    "valid_json_object_rate": 1.0,
+    "valid_schema_rate": 0.8888888888888888,
+    "per_class_f1": {
+      "HIGH": 0.8771929824561403,
+      "MEDIUM": 0.0,
+      "LOW": 0.8888888888888888
+    },
+    "confusion_matrix": {
+      "HIGH": {
+        "HIGH": 50,
+        "MEDIUM": 0,
+        "LOW": 0,
+        "INVALID": 0
+      },
+      "MEDIUM": {
+        "HIGH": 14,
+        "MEDIUM": 0,
+        "LOW": 0,
+        "INVALID": 6
+      },
+      "LOW": {
+        "HIGH": 0,
+        "MEDIUM": 0,
+        "LOW": 16,
+        "INVALID": 4
+      }
+    }
+  },
+  "trained": {
+    "examples": 90,
+    "risk_accuracy": 0.9333333333333333,
+    "scam_category_accuracy": 0.7888888888888889,
+    "high_risk_precision": 0.96,
+    "high_risk_recall": 0.96,
+    "risk_macro_f1": 0.9181620718462824,
+    "low_risk_false_positive_rate": 0.0,
+    "valid_json_object_rate": 1.0,
+    "valid_schema_rate": 1.0,
+    "per_class_f1": {
+      "HIGH": 0.96,
+      "MEDIUM": 0.8421052631578947,
+      "LOW": 0.9523809523809523
+    },
+    "confusion_matrix": {
+      "HIGH": {
+        "HIGH": 48,
+        "MEDIUM": 2,
+        "LOW": 0,
+        "INVALID": 0
+      },
+      "MEDIUM": {
+        "HIGH": 2,
+        "MEDIUM": 16,
+        "LOW": 2,
+        "INVALID": 0
+      },
+      "LOW": {
+        "HIGH": 0,
+        "MEDIUM": 0,
+        "LOW": 20,
+        "INVALID": 0
+      }
+    }
+  },
+  "change_percentage_points": {
+    "risk_accuracy": 20.0,
+    "scam_category_accuracy": 21.111,
+    "high_risk_precision": 17.875,
+    "high_risk_recall": -4.0,
+    "risk_macro_f1": 32.947,
+    "low_risk_false_positive_rate": 0.0,
+    "valid_json_object_rate": 0.0,
+    "valid_schema_rate": 11.111
+  }
+}

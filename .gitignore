@@ -251,3 +251,21 @@ models/
 # Local datasets
 data/*.csv
 data/*.jsonl
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+
+# Downloaded model archives
+models/*.zip
+models/*.tar.gz
+
+# Local credentials and tokens
+token.txt
+tokens.json
+hf_token.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
